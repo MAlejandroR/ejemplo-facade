@@ -35,4 +35,8 @@ php -S localhost:8000
 
 Acceder a http://localhost:8000.
 
-Como he comentado anteriormente, las operaciones son simuladas,no se guardan datos en las bd, ni se envían email,  solo retorna un  texto 
+## Otras consideraciones
+Como he comentado anteriormente, las operaciones son simuladas,no se guardan datos en las bd, ni se envían email,  solo retorna un  texto
+
+Se utiliza psr-4 de composer para el autoload
+
