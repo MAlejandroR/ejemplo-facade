@@ -1,0 +1,15 @@
+{
+    "name": "manuel/facade",
+    "autoload": {
+        "psr-4": {
+            "Enrollment\\": "./class"
+        }
+    },
+    "authors": [
+        {
+            "name": "MAlejandro",
+            "email": "manuelromeromiguel@gmail.com"
+        }
+    ]
+
+}
