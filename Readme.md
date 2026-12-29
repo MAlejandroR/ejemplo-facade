@@ -1,8 +1,6 @@
 # Patrón de diseño Facade
 
-Ejemplo didáctico en PHP para comprender el patrón de diseño
-**Facade**, simulando el proceso de matriculación de un estudiante
-en un centro educativo.
+Ejemplo didáctico en PHP para comprender el patrón de diseño **Facade**, simulando el proceso de matriculación de un estudiante en un centro educativo.
 
 ## Servicios
 
@@ -21,10 +19,10 @@ Cada clase tendrá un único método que retornará un texto para emular la acci
 - `main`: implementación sin Facade.
 - `with-facade`: implementación utilizando Facade.
 
-## Implementación actual: sin Facade
+## Implementación actual: con Facade
 
-El cliente debe conocer, instanciar y coordinar directamente
-los cinco servicios.
+El cliente accede a los servicios mediante una interfaz común, proporcionada por la clase `EnrollFacade`, sin necesidad de instanciar directamente los servicios.
+
 
 ## Instalación y ejecución
 
